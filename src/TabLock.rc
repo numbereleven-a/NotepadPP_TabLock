@@ -1,0 +1,34 @@
+#include <windows.h>
+#include "Version.h"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION TABLOCK_VERSION_TUPLE
+ PRODUCTVERSION TABLOCK_VERSION_TUPLE
+ FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+#ifdef _DEBUG
+ FILEFLAGS VS_FF_DEBUG
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_DLL
+ FILESUBTYPE VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "TabLock contributors\0"
+            VALUE "FileDescription", "TabLock Notepad++ plugin\0"
+            VALUE "FileVersion", TABLOCK_VERSION_STRING "\0"
+            VALUE "InternalName", "TabLock.dll\0"
+            VALUE "OriginalFilename", "TabLock.dll\0"
+            VALUE "ProductName", "TabLock\0"
+            VALUE "ProductVersion", TABLOCK_VERSION_STRING "\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

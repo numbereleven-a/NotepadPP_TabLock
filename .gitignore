@@ -1,0 +1,17 @@
+/build*/
+/dist/
+/artifacts/
+/bin/
+/obj/
+/TestResults/
+AGENTS.md
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.o
+*.res
+*.user
+*.suo
+*.VC.db

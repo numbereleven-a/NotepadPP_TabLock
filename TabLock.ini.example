@@ -1,0 +1,6 @@
+[TabLock]
+EscapeHoldMs=5000
+AutoSave=true
+AutoSaveIntervalMs=5000
+AllowClipboard=true
+DebugLog=false
