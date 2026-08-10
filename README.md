@@ -39,7 +39,7 @@ deliberate escape by an administrator or another process.
 
 ## Installation
 
-1. Download `NppTabLock-1.0-x64.zip` from the Download section below.
+1. Download `TabLock-1.0-x64.zip` from the Download section below.
 2. Close every Notepad++ window.
 3. Create `%ProgramFiles%\Notepad++\plugins\TabLock` if it does not already
    exist.

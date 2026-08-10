@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.21)
 
 project(
-    NppTabLock
+    TabLock
     VERSION 1.0
     DESCRIPTION "Lock Notepad++ to the current document while preserving safe typing"
     LANGUAGES CXX RC)
@@ -81,8 +81,8 @@ endif()
 install(TARGETS TabLock RUNTIME DESTINATION .)
 
 set(CPACK_GENERATOR ZIP)
-set(CPACK_PACKAGE_NAME NppTabLock)
+set(CPACK_PACKAGE_NAME TabLock)
 set(CPACK_PACKAGE_VERSION "${PROJECT_VERSION}")
-set(CPACK_PACKAGE_FILE_NAME "NppTabLock-${PROJECT_VERSION}-x64")
+set(CPACK_PACKAGE_FILE_NAME "TabLock-${PROJECT_VERSION}-x64")
 set(CPACK_INCLUDE_TOPLEVEL_DIRECTORY OFF)
 include(CPack)
